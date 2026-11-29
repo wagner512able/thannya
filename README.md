@@ -2,7 +2,7 @@
 
 # THANNYA
 
-A tool for the annotation and identification of orthologous and unique microsatellites in genomes. THANNYA supports annotation of individual FASTA files and comparative identification of orthologous and unique SSRs across multiple genomes (chloroplasts of plants/algae, mitochondria of animals). Give it **one FASTA** to annotate its SSRs or **2 or more FASTA files** to compare them across species (up to 30 files on the web; locally, the CLI defaults to 50 and can be raised with `--max-files`): shared, absent, longer/shorter and exclusive SSRs, with flanking regions ready for primer design.
+A web and command-line tool for annotating and comparing orthologous and exclusive microsatellites across multiple genomes. THANNYA supports annotation of individual FASTA files and comparative identification of orthologous and unique SSRs across multiple genomes (chloroplasts of plants/algae, mitochondria of animals). Give it **one FASTA** to annotate its SSRs or **2 or more FASTA files** to compare them across species (up to 30 files on the web; locally, the CLI defaults to 50 and can be raised with `--max-files`): shared, absent, longer/shorter and exclusive SSRs, with flanking regions ready for primer design.
 
 Tested on **Linux** (local machines and HPC servers), **Windows 11** and **macOS**, with identical results on all platforms.
 
